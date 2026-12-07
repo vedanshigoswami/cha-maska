@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cha Maska — Artisanal Chai, Courtyard Cafe &amp; Bakery | Dampier Nagar, Mathura</title>
+  <meta name="description" content="Experience Cha Maska in Dampier Nagar, Mathura. Handcrafted kulhad chai, signature butter bun maska, wood-fired specialties, live acoustic weekends, and courtyard hospitality.">
+  <meta name="theme-color" content="#1A120E">
+
+  <!-- Google Fonts: Cormorant Garamond, Caveat & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#1A120E',
+            roast: '#271B14',
+            terracotta: '#C85A32',
+            terracottaLight: '#E0744D',
+            cream: '#FAF6F0',
+            sand: '#F2E8DA',
+            gold: '#D99B4E',
+            sage: '#4A634E'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Caveat"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      background-color: #FAF6F0;
+      color: #1A120E;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Wordmark Styling */
+    .wordmark-cha {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      font-size: 2.15rem;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      display: inline-block;
+      transform: scaleY(1.12);
+    }
+
+    .wordmark-maska {
+      font-family: 'Caveat', cursive;
+      font-weight: 700;
+      font-size: 2.1rem;
+      line-height: 1;
+      color: #C85A32;
+      margin-left: 2px;
+      display: inline-block;
+      transform: rotate(-3deg);
+    }
+
+    /* Architectural Arch Frame */
+    .courtyard-arch {
+      border-radius: 9999px 9999px 18px 18px;
+    }
+
+    /* Subtle Hero Zoom */
+    @keyframes slowBreath {
+      0%, 100% { transform: scale(1.02); }
+      50% { transform: scale(1.07); }
+    }
+    .animate-hero-bg {
+      animation: slowBreath 20s ease-in-out infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F2E8DA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C85A32;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="bg-cream text-espresso selection:bg-terracotta selection:text-white">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-espresso text-sand/90 text-xs py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+        <span>Open Daily: <strong class="text-white font-medium">12:00 PM – 11:30 PM</strong> &bull; Behind Heera Crystal Inn, Dampier Nagar, Mathura</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-5">
+        <span class="text-gold font-medium">&#9733; 4.8 Rated (2,000+ Reviews)</span>
+        <a href="tel:+919105033033" class="hover:text-white transition-colors">+91 91050 33033</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION HEADER -->
+  <header id="navbar" class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-espresso/10 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Wordmark -->
+      <a href="#top" class="inline-flex items-baseline focus:outline-none group" aria-label="Cha Maska Mathura Home">
+        <span class="wordmark-cha text-espresso">cha</span><span class="wordmark-maska">maska</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-espresso/80" aria-label="Main Navigation">
+        <a href="#story" class="hover:text-terracotta transition-colors">Our Story</a>
+        <a href="#menu" class="hover:text-terracotta transition-colors">Menu</a>
+        <a href="#courtyard" class="hover:text-terracotta transition-colors">The Courtyard</a>
+        <a href="#events" class="hover:text-terracotta transition-colors">Live Acoustic</a>
+        <a href="#visit" class="hover:text-terracotta transition-colors">Visit Us</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="openTrayModal()" id="headerTrayBtn" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-sand hover:bg-espresso/10 text-espresso text-xs font-semibold transition-colors">
+          <span>Your Tray</span>
+          <span id="headerTrayCount" class="px-2 py-0.5 rounded-full bg-terracotta text-white text-[11px]">0</span>
+        </button>
+
+        <a href="#visit" class="px-5 py-2.5 rounded-full bg-terracotta hover:bg-terracottaLight text-white text-xs sm:text-sm font-semibold tracking-wide shadow-sm transition-all">
+          Book a Table
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" id="mobileMenuToggle" class="md:hidden p-2 rounded-lg text-espresso hover:bg-sand" aria-label="Toggle Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-espresso/10 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#story" onclick="closeMobileMenu()" class="block py-2 text-sm font-medium hover:text-terracotta">Our Story</a>
+      <a href="#menu" onclick="closeMobileMenu()" class="block py-2 text-sm font-medium hover:text-terracotta">Menu &amp; Specialties</a>
+      <a href="#courtyard" onclick="closeMobileMenu()" class="block py-2 text-sm font-medium hover:text-terracotta">The Courtyard &amp; Kulhad Wall</a>
+      <a href="#events" onclick="closeMobileMenu()" class="block py-2 text-sm font-medium hover:text-terracotta">Live Acoustic Weekends</a>
+      <a href="#visit" onclick="closeMobileMenu()" class="block py-2 text-sm font-medium hover:text-terracotta">Visit &amp; Reservations</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="relative bg-espresso text-cream overflow-hidden">
+      <!-- Background Ambient Image -->
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1800&q=80"
+             onerror="this.onerror=null;this.src='https://placehold.co/1800x1000/1A120E/D99B4E?text=Cha+Maska+Courtyard+Mathura';"
+             alt="Warm Courtyard Cafe Ambience at Cha Maska Mathura"
+             class="w-full h-full object-cover opacity-35 animate-hero-bg">
+        <div class="absolute inset-0 bg-gradient-to-r from-espresso via-espresso/85 to-espresso/45"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Editorial Content -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-gold text-xs font-semibold uppercase tracking-[0.18em]">
+              <span>Dampier Nagar, Mathura</span>
+              <span>&bull;</span>
+              <span>Est. 2021</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-[4.25rem] font-semibold leading-[1.06] tracking-tight text-white">
+              Where Earthen Kulhads Meet <span class="italic text-gold">Unhurried</span> Conversations.
+            </h1>
+
+            <p class="text-base sm:text-lg text-sand/85 max-w-xl leading-relaxed">
+              Hand-thrown terracotta kulhad chai, whipped white butter bun maska, wood-fired specialties, and a breezy courtyard sanctuary tucked behind Heera Crystal Inn.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#menu" class="px-7 py-3.5 rounded-full bg-terracotta hover:bg-terracottaLight text-white text-sm font-semibold tracking-wide shadow-lg transition-all">
+                Explore Menu
+              </a>
+              <button type="button" onclick="openReelModal()" class="px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white text-sm font-medium inline-flex items-center gap-2.5 transition-all">
+                <svg class="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>Watch Courtyard Reel</span>
+              </button>
+            </div>
+
+            <!-- Trust & Signature Highlights -->
+            <div class="pt-6 border-t border-white/15 grid grid-cols-3 gap-4 max-w-lg">
+              <div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-gold">30+</div>
+                <div class="text-xs text-sand/70 mt-0.5">Artisanal Chai &amp; Brews</div>
+              </div>
+              <div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-white">4.8 &#9733;</div>
+                <div class="text-xs text-sand/70 mt-0.5">2,000+ Guest Reviews</div>
+              </div>
+              <div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-gold">100%</div>
+                <div class="text-xs text-sand/70 mt-0.5">Pure Veg Kitchen</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Arched Showcase Card -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md">
+              <div class="courtyard-arch overflow-hidden border-2 border-gold/40 shadow-2xl bg-roast">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr0XbPRwThRcviFHrP0sDIikp3sYqT7K4CARKJI_wsudtgiSLlULoS7uI&s=10"
+                     onerror="this.onerror=null;this.src='https://placehold.co/800x960/271B14/FAF6F0?text=Kulhad+Chai+%26+Bun+Maska';"
+                     alt="Traditional Kulhad Masala Chai and Butter Bun Maska"
+                     class="w-full h-[420px] sm:h-[460px] object-cover">
+              </div>
+              <!-- Floating Signature Badge -->
+              <div class="absolute -bottom-5 left-4 right-4 sm:left-6 sm:right-6 bg-cream text-espresso p-4 rounded-2xl shadow-xl border border-espresso/10 flex items-center justify-between gap-4">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">House Ritual</span>
+                  <h2 class="font-serif text-xl font-bold leading-tight">Kesar Kulhad Cha &amp; Bun Maska</h2>
+                  <p class="text-xs text-espresso/70">Served hot in unglazed Braj clay</p>
+                </div>
+                <button type="button" onclick="quickAddSignature()" class="shrink-0 px-4 py-2 rounded-full bg-espresso hover:bg-terracotta text-white text-xs font-semibold transition-colors">
+                  + Add ₹197
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR STORY SECTION -->
+    <section id="story" class="py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZz6h2spMoiq63Gmf-dX0R708Cy4Bp20sRvHI3lvvLhQmWf1HxrANcbszv&s=10"
+               onerror="this.onerror=null;this.src='https://placehold.co/600x750/271B14/FAF6F0?text=Cha+Maska+Dining';"
+               alt="Warm indoor cafe seating at Cha Maska"
+               class="rounded-2xl h-64 sm:h-80 w-full object-cover shadow-md">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.NCxyB75zvLZ6fw9sYZkHrgHaNK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+               onerror="this.onerror=null;this.src='https://placehold.co/600x750/C85A32/FAF6F0?text=Fresh+Brews';"
+               alt="Freshly brewed coffee and chai poured at Cha Maska"
+               class="rounded-2xl h-64 sm:h-80 w-full object-cover shadow-md mt-8">
+        </div>
+
+        <div class="lg:col-span-6 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">Our Story &bull; Dampier Nagar</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-espresso leading-tight">
+            Crafted for Slow Mornings, Golden Hours &amp; Midnight Cravings.
+          </h2>
+          <p class="text-espresso/75 leading-relaxed">
+            Born in the heart of Mathura in 2021, <strong>Cha Maska</strong> began with a simple devotion: honoring India’s timeless chai-and-maska ritual inside an inspiring courtyard space.
+          </p>
+          <p class="text-espresso/75 leading-relaxed">
+            From our iconic wall of hand-stacked terracotta kulhads to black wrought-iron arches, warm tungsten lighting, and an open kitchen baking fresh milk buns daily—every corner invites you to pause, connect, and savor honest flavors.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-sand/70 border border-espresso/10">
+              <h3 class="font-serif text-xl font-bold text-espresso">Local Braj Pottery</h3>
+              <p class="text-xs text-espresso/70 mt-1">Every kulhad is hand-thrown by local Mathura potters for authentic earthy aroma.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-sand/70 border border-espresso/10">
+              <h3 class="font-serif text-xl font-bold text-espresso">House-Whipped Maska</h3>
+              <p class="text-xs text-espresso/70 mt-1">Churned white butter layered generously onto warm, golden-toasted bakery buns.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MENU SECTION -->
+    <section id="menu" class="py-20 bg-sand/60 border-y border-espresso/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">Curated Menu</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-espresso mt-1">Kulhad Chai, Bun Maska &amp; Kitchen</h2>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button type="button" onclick="openTrayModal()" class="px-5 py-2.5 rounded-full bg-espresso hover:bg-terracotta text-white text-xs sm:text-sm font-semibold transition-colors">
+              View Table Tray (<span id="menuTrayBadge">0</span>)
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2 mb-10" role="tablist">
+          <button type="button" onclick="filterMenu('all')" data-cat="all" class="menu-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-terracotta text-white transition-colors">All Specialties</button>
+          <button type="button" onclick="filterMenu('chai')" data-cat="chai" class="menu-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-cream text-espresso border border-espresso/15 hover:border-terracotta transition-colors">Kulhad Chai &amp; Coffee</button>
+          <button type="button" onclick="filterMenu('maska')" data-cat="maska" class="menu-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-cream text-espresso border border-espresso/15 hover:border-terracotta transition-colors">Bun Maska &amp; Bakery</button>
+          <button type="button" onclick="filterMenu('mains')" data-cat="mains" class="menu-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-cream text-espresso border border-espresso/15 hover:border-terracotta transition-colors">Wood-Fired &amp; Mains</button>
+          <button type="button" onclick="filterMenu('coolers')" data-cat="coolers" class="menu-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-cream text-espresso border border-espresso/15 hover:border-terracotta transition-colors">Iced Brews &amp; Coolers</button>
+        </div>
+
+        <!-- Menu Items Grid -->
+        <div id="menuGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- THE COURTYARD & INSTAGRAM REEL SHOWCASE -->
+    <section id="courtyard" class="py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">The Space &amp; Community</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-espresso mt-1">Step Inside the Courtyard</h2>
+        </div>
+        <a href="https://www.instagram.com/chamaskamathura/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-terracotta hover:underline">
+          <span>Follow @chamaskamathura</span>
+          <span>&rarr;</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Featured Vertical 9:16 Instagram Reel Showcase Card -->
+        <div class="lg:col-span-4">
+          <div class="rounded-2xl overflow-hidden bg-espresso border border-espresso/15 shadow-xl">
+            <div class="px-4 py-3 bg-roast text-sand flex items-center justify-between text-xs">
+              <span class="font-semibold tracking-wide">@chamaskamathura &bull; Featured Reel</span>
+              <a href="https://www.instagram.com/reel/DEEjkgtygoU/" target="_blank" rel="noopener" class="text-gold hover:underline">Open IG &nearr;</a>
+            </div>
+            <div class="relative w-full aspect-[9/16] bg-espresso">
+              <iframe
+                src="https://www.instagram.com/reel/DEEjkgtygoU/embed"
+                title="Cha Maska Mathura Courtyard Instagram Reel"
+                class="w-full h-full border-0"
+                allowtransparency="true"
+                allow="encrypted-media"
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architectural Photo Grid -->
+        <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="rounded-2xl overflow-hidden bg-sand border border-espresso/10 shadow-sm group">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QncROFYTL_LS7DQleZmabKSPWLTZJAxfk-70o6le8lrI9FXn6vC_AKVIhnCXB29_w7RXA5LQn2HPuzGl52IsfATZ1Q7z32oEGVHaVKgJHFO5HL-g83oQMF5uNuCIHShMKVf0QWI3DijPCh=w141-h235-n-k-no-nu"
+                   onerror="this.onerror=null;this.src='https://placehold.co/800x600/271B14/FAF6F0?text=Wrought+Iron+Courtyard';"
+                   alt="Open air courtyard seating at Cha Maska Mathura"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">01 &bull; Open-Air Sanctuary</span>
+              <h3 class="font-serif text-2xl font-bold text-espresso mt-1">Wrought-Iron Courtyard Arches</h3>
+              <p class="text-xs text-espresso/75 mt-1.5 leading-relaxed">Breezy stone-paved seating framed by custom black iron arches, greenery, and golden-hour sunlight.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden bg-sand border border-espresso/10 shadow-sm group">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-AU_DnSYqYSYvx3czx4g-prqvt07M350rSw9zpBkIECdbQSFqgGtJUSKa&s=10"
+                   onerror="this.onerror=null;this.src='https://placehold.co/800x600/C85A32/FAF6F0?text=Warm+Dining+Room';"
+                   alt="Warm indoor tungsten lighting dining room at Cha Maska"
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">02 &bull; Cozy Comfort</span>
+              <h3 class="font-serif text-2xl font-bold text-espresso mt-1">Warm Plaster &amp; Sconce Dining</h3>
+              <p class="text-xs text-espresso/75 mt-1.5 leading-relaxed">Air-conditioned indoor tables accented by earthy terracotta craftwork and intimate sconce lighting.</p>
+            </div>
+          </div>
+
+          <!-- Walkthrough Banner Card -->
+          <div class="sm:col-span-2 rounded-2xl bg-espresso text-cream p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.18em] text-gold">Virtual Walkthrough</span>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold mt-1">Experience the Evening Vibe Before You Visit</h3>
+              <p class="text-xs sm:text-sm text-sand/80 mt-1.5 max-w-xl">Take a quick look inside our Dampier Nagar courtyard, live tea counter, and evening ambience.</p>
+            </div>
+            <button type="button" onclick="openReelModal()" class="shrink-0 px-6 py-3 rounded-full bg-terracotta hover:bg-terracottaLight text-white text-xs sm:text-sm font-semibold transition-colors">
+              Launch Walkthrough
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE ACOUSTIC WEEKENDS SECTION -->
+    <section id="events" class="py-16 bg-roast text-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl border border-gold/25 bg-espresso/60 p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="space-y-3 max-w-2xl">
+            <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-bold uppercase tracking-widest">
+              Fridays &amp; Saturdays &bull; 4:00 PM – 6:00 PM
+            </span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white">
+              Golden-Hour Acoustic Courtyard Sessions
+            </h2>
+            <p class="text-sm sm:text-base text-sand/80 leading-relaxed">
+              Unwind to live indie guitar, soulful ghazals, and local Mathura artists performing unplugged under the courtyard arches with hot kulhads on every table.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="https://wa.me/919105033033?text=Hello%20Cha%20Maska%20Mathura!%20I%20would%20like%20to%20reserve%20a%20seat%20for%20the%20Weekend%20Acoustic%20Session." target="_blank" rel="noopener" class="px-7 py-3.5 rounded-full bg-gold hover:bg-white text-espresso text-sm font-bold transition-colors">
+              Reserve Acoustic Seat
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT US & TABLE RESERVATION SECTION -->
+    <footer id="visit" class="py-20 lg:py-24 bg-cream border-t border-espresso/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Location & Contact Details -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">Visit Cha Maska</span>
+              <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-espresso mt-1">Find Us in Mathura</h2>
+            </div>
+
+            <div class="space-y-4 text-sm text-espresso/80">
+              <div class="p-4 rounded-xl bg-sand/70 border border-espresso/10">
+                <strong class="block text-xs uppercase tracking-wider text-espresso/60 mb-1">Address</strong>
+                64/397, Behind Heera Crystal Inn, Maghora, Dampier Nagar, Mathura, Uttar Pradesh 281001
+              </div>
+
+              <div class="p-4 rounded-xl bg-sand/70 border border-espresso/10">
+                <strong class="block text-xs uppercase tracking-wider text-espresso/60 mb-1">Opening Hours</strong>
+                Monday – Sunday: 12:00 PM – 11:30 PM
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-2">
+                <a href="tel:+919105033033" class="px-5 py-3 rounded-full bg-espresso text-white text-xs font-semibold hover:bg-terracotta transition-colors">
+                  Call +91 91050 33033
+                </a>
+                <a href="https://wa.me/919105033033?text=Hello%20Cha%20Maska%20Mathura!%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener" class="px-5 py-3 rounded-full bg-sage text-white text-xs font-semibold hover:opacity-90 transition-opacity">
+                  WhatsApp Concierge
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instant Table Booking Form -->
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl bg-sand/80 border border-espresso/10 p-6 sm:p-10 shadow-sm">
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso">Book Your Table</h3>
+              <p class="text-xs sm:text-sm text-espresso/70 mt-1 mb-6">Reserve indoor or courtyard seating in seconds and send directly via WhatsApp.</p>
+
+              <form id="reservationForm" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="resName" class="block text-xs font-semibold text-espresso/80 mb-1">Guest Name</label>
+                    <input type="text" id="resName" required placeholder="Your full name" class="w-full px-4 py-2.5 rounded-xl bg-cream border border-espresso/15 text-sm focus:outline-none focus:border-terracotta">
+                  </div>
+                  <div>
+                    <label for="resGuests" class="block text-xs font-semibold text-espresso/80 mb-1">Party Size</label>
+                    <select id="resGuests" class="w-full px-4 py-2.5 rounded-xl bg-cream border border-espresso/15 text-sm focus:outline-none focus:border-terracotta">
+                      <option value="2 Guests">2 Guests</option>
+                      <option value="3–4 Guests" selected>3–4 Guests</option>
+                      <option value="5–6 Guests">5–6 Guests</option>
+                      <option value="7+ Celebration">7+ Celebration</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div>
+                    <label for="resDate" class="block text-xs font-semibold text-espresso/80 mb-1">Date</label>
+                    <input type="date" id="resDate" required class="w-full px-4 py-2.5 rounded-xl bg-cream border border-espresso/15 text-sm focus:outline-none focus:border-terracotta">
+                  </div>
+                  <div>
+                    <label for="resTime" class="block text-xs font-semibold text-espresso/80 mb-1">Time</label>
+                    <select id="resTime" class="w-full px-4 py-2.5 rounded-xl bg-cream border border-espresso/15 text-sm focus:outline-none focus:border-terracotta">
+                      <option value="1:00 PM">1:00 PM</option>
+                      <option value="4:30 PM">4:30 PM</option>
+                      <option value="7:30 PM" selected>7:30 PM</option>
+                      <option value="9:00 PM">9:00 PM</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="resArea" class="block text-xs font-semibold text-espresso/80 mb-1">Preference</label>
+                    <select id="resArea" class="w-full px-4 py-2.5 rounded-xl bg-cream border border-espresso/15 text-sm focus:outline-none focus:border-terracotta">
+                      <option value="Courtyard Open-Air">Courtyard</option>
+                      <option value="Indoor Dining">Indoor AC</option>
+                    </select>
+                  </div>
+                </div>
+
+                <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-terracotta hover:bg-terracottaLight text-white text-sm font-semibold shadow-md transition-colors">
+                  Confirm Booking on WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-16 pt-8 border-t border-espresso/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-espresso/60">
+          <div class="inline-flex items-baseline">
+            <span class="wordmark-cha text-espresso" style="font-size:1.6rem;">cha</span><span class="wordmark-maska" style="font-size:1.55rem;">maska</span>
+          </div>
+          <p>&copy; Cha Maska Mathura &bull; Dampier Nagar, Behind Heera Crystal Inn</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- VIRTUAL COURTYARD WALKTHROUGH MODAL (WITH EMBEDDED REEL DEEjkgtygoU) -->
+  <div id="reelModal" class="hidden fixed inset-0 z-50 bg-espresso/85 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Virtual Courtyard Walkthrough">
+    <div class="bg-roast border border-gold/30 rounded-3xl max-w-md w-full overflow-hidden shadow-2xl">
+      <div class="px-5 py-4 flex items-center justify-between border-b border-white/10 text-cream">
+        <div>
+          <span class="text-[11px] uppercase tracking-widest text-gold font-bold">Cha Maska Courtyard</span>
+          <h3 class="font-serif text-xl font-semibold">Virtual Walkthrough</h3>
+        </div>
+        <button type="button" onclick="closeReelModal()" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-xs text-white">Close &times;</button>
+      </div>
+      <div class="aspect-[9/16] max-h-[72vh] w-full bg-espresso">
+        <iframe
+          src="https://www.instagram.com/reel/DEEjkgtygoU/embed"
+          title="Cha Maska Courtyard Walkthrough Reel"
+          class="w-full h-full border-0"
+          allowtransparency="true"
+          allow="encrypted-media"
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- TABLE TRAY DRAWER MODAL -->
+  <div id="trayModal" class="hidden fixed inset-0 z-50 bg-espresso/60 backdrop-blur-xs justify-end" role="dialog" aria-modal="true" aria-label="Your Table Tray">
+    <div class="w-full max-w-md bg-cream h-full flex flex-col justify-between p-6 shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-espresso/10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Cha Maska</span>
+            <h3 class="font-serif text-2xl font-bold text-espresso">Your Table Tray</h3>
+          </div>
+          <button type="button" onclick="closeTrayModal()" class="text-xs font-semibold px-3 py-1.5 rounded-full bg-sand hover:bg-espresso/10">Close</button>
+        </div>
+
+        <div id="trayList" class="py-4 space-y-3 max-h-[62vh] overflow-y-auto"></div>
+      </div>
+
+      <div class="pt-4 border-t border-espresso/15 space-y-4">
+        <div class="flex items-center justify-between">
+          <span class="text-sm text-espresso/70">Estimated Total</span>
+          <span id="trayTotal" class="font-serif text-2xl font-bold text-espresso">₹0</span>
+        </div>
+        <div class="flex gap-3">
+          <button type="button" onclick="clearTrayItems()" class="px-4 py-3 rounded-full border border-espresso/20 text-xs font-semibold">Clear</button>
+          <button type="button" onclick="orderTrayViaWhatsApp()" class="flex-1 py-3 rounded-full bg-terracotta hover:bg-terracottaLight text-white text-xs font-semibold transition-colors">
+            Send Order on WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    function closeMobileMenu() { mobileMenu.classList.add('hidden'); }
+
+    // Default Date for Booking
+    const resDate = document.getElementById('resDate');
+    if (resDate) resDate.value = new Date().toISOString().split('T')[0];
+
+    // Menu Catalog
+    const MENU_DATA = [
+      { id: 'kesar-cha', cat: 'chai', name: 'Kesar Kulhad Cha', price: 105, tag: 'Bestseller', desc: 'Assam tea slow-brewed with Kashmiri saffron strands and served in unglazed clay.' },
+      { id: 'adrak-cha', cat: 'chai', name: 'Ghar Wali Adrak Elaichi Cha', price: 75, tag: 'Classic', desc: 'Freshly crushed ginger and green cardamom simmered to comforting perfection.' },
+      { id: 'hazelnut-coffee', cat: 'chai', name: 'Roasted Hazelnut Cold Coffee', price: 185, tag: 'Barista Pick', desc: 'Creamy blended Arabica espresso infused with toasted hazelnut.' },
+      { id: 'bun-maska', cat: 'maska', name: 'Signature Whipped Bun Maska', price: 92, tag: 'Must Try', desc: 'Warm house-baked milk bun slathered generously with churned white butter.' },
+      { id: 'garlic-bun', cat: 'maska', name: 'Roasted Garlic Herb Maska Bun', price: 115, tag: 'Savory', desc: 'Golden-toasted bun brushed with aromatic herb butter and flaky sea salt.' },
+      { id: 'walnut-brownie', cat: 'maska', name: 'Warm Chocolate Walnut Brownie', price: 195, tag: 'Bakery', desc: 'Fudgy dark cocoa square baked with crunchy roasted walnuts.' },
+      { id: 'woodfired-pizza', cat: 'mains', name: 'Wood-Fired Courtyard Garden Pizza', price: 345, tag: 'Wood-Fired', desc: 'Thin-crust hand-stretched base, San Marzano tomato sauce, charred veggies & mozzarella.' },
+      { id: 'baked-cannelloni', cat: 'mains', name: 'Creamy Baked Spinach Cannelloni', price: 345, tag: 'Chef Special', desc: 'Stuffed pasta rolls baked under velvety béchamel and aged cheddar.' },
+      { id: 'mint-cooler', cat: 'coolers', name: 'Garden Mint & Lemon Iced Brew', price: 145, tag: 'Refreshing', desc: 'Chilled botanical green tea shaken with garden mint and fresh lime.' }
+    ];
+
+    let currentCategory = 'all';
+    const tray = new Map();
+
+    function filterMenu(category) {
+      currentCategory = category;
+      document.querySelectorAll('.menu-tab').forEach(btn => {
+        const active = btn.dataset.cat === category;
+        btn.className = active
+          ? 'menu-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-terracotta text-white transition-colors'
+          : 'menu-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-cream text-espresso border border-espresso/15 hover:border-terracotta transition-colors';
+      });
+      renderMenu();
+    }
+
+    function renderMenu() {
+      const grid = document.getElementById('menuGrid');
+      const items = currentCategory === 'all' ? MENU_DATA : MENU_DATA.filter(i => i.cat === currentCategory);
+      grid.innerHTML = items.map(item => {
+        const qty = tray.get(item.id)?.qty || 0;
+        return `
+          <article class="rounded-2xl bg-cream border border-espresso/10 p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta">${item.tag}</span>
+                <span class="font-serif text-xl font-bold text-espresso">₹${item.price}</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-espresso leading-snug">${item.name}</h3>
+              <p class="text-xs sm:text-sm text-espresso/75 mt-2 leading-relaxed">${item.desc}</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-espresso/10 flex items-center justify-between">
+              <span class="text-[11px] text-sage font-semibold">&bull; 100% Vegetarian</span>
+              <button type="button" onclick="addItemToTray('${item.id}')" class="px-4 py-2 rounded-full text-xs font-semibold transition-colors ${qty ? 'bg-terracotta text-white' : 'bg-sand hover:bg-espresso hover:text-white text-espresso'}">
+                ${qty ? `In Tray (${qty}) +` : '+ Add to Tray'}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function addItemToTray(id) {
+      const item = MENU_DATA.find(i => i.id === id);
+      if (!item) return;
+      const cur = tray.get(id) || { item, qty: 0 };
+      tray.set(id, { item, qty: cur.qty + 1 });
+      updateTrayUI();
+      renderMenu();
+    }
+
+    function quickAddSignature() {
+      addItemToTray('kesar-cha');
+      addItemToTray('bun-maska');
+      openTrayModal();
+    }
+
+    function updateTrayUI() {
+      let totalQty = 0;
+      tray.forEach(entry => { totalQty += entry.qty; });
+      document.getElementById('headerTrayCount').textContent = totalQty;
+      document.getElementById('menuTrayBadge').textContent = totalQty;
+      const headerBtn = document.getElementById('headerTrayBtn');
+      if (totalQty > 0) headerBtn.classList.remove('hidden');
+      else headerBtn.classList.add('hidden');
+    }
+
+    function openTrayModal() {
+      renderTrayList();
+      const modal = document.getElementById('trayModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeTrayModal() {
+      const modal = document.getElementById('trayModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function renderTrayList() {
+      const list = document.getElementById('trayList');
+      let sum = 0;
+      if (tray.size === 0) {
+        list.innerHTML = '<p class="text-sm text-espresso/60 py-10 text-center">Your table tray is empty. Add your favorite chai or bun maska from the menu.</p>';
+        document.getElementById('trayTotal').textContent = '₹0';
+        return;
+      }
+      const html = [];
+      tray.forEach(({ item, qty }) => {
+        sum += item.price * qty;
+        html.push(`
+          <div class="flex items-center justify-between p-3 rounded-xl bg-sand/70 border border-espresso/10 text-sm">
+            <div>
+              <div class="font-semibold text-espresso">${item.name}</div>
+              <div class="text-xs text-espresso/65">${qty} &times; ₹${item.price}</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-bold">₹${item.price * qty}</span>
+              <button type="button" onclick="removeOneFromTray('${item.id}')" class="w-6 h-6 rounded-full bg-cream border border-espresso/20 text-xs font-bold">&minus;</button>
+            </div>
+          </div>
+        `);
+      });
+      list.innerHTML = html.join('');
+      document.getElementById('trayTotal').textContent = `₹${sum}`;
+    }
+
+    function removeOneFromTray(id) {
+      const entry = tray.get(id);
+      if (!entry) return;
+      if (entry.qty <= 1) tray.delete(id);
+      else tray.set(id, { item: entry.item, qty: entry.qty - 1 });
+      updateTrayUI();
+      renderTrayList();
+      renderMenu();
+    }
+
+    function clearTrayItems() {
+      tray.clear();
+      updateTrayUI();
+      renderTrayList();
+      renderMenu();
+    }
+
+    function orderTrayViaWhatsApp() {
+      if (tray.size === 0) return;
+      let sum = 0;
+      const lines = [];
+      tray.forEach(({ item, qty }) => {
+        sum += item.price * qty;
+        lines.push(`• ${qty}x ${item.name} (₹${item.price * qty})`);
+      });
+      const message = `Hello Cha Maska Mathura! Here is our Table Order:\n${lines.join('\n')}\nEstimated Total: ₹${sum}`;
+      window.open(`https://wa.me/919105033033?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+    }
+
+    // Reel Walkthrough Modal Controls
+    function openReelModal() {
+      const m = document.getElementById('reelModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeReelModal() {
+      const m = document.getElementById('reelModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    // Reservation Form Submission
+    document.getElementById('reservationForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('resName').value.trim();
+      const guests = document.getElementById('resGuests').value;
+      const date = document.getElementById('resDate').value;
+      const time = document.getElementById('resTime').value;
+      const area = document.getElementById('resArea').value;
+
+      const msg = `Hello Cha Maska Mathura! I'd like to reserve a table:\nName: ${name}\nGuests: ${guests}\nDate: ${date}\nTime: ${time}\nSeating: ${area}`;
+      window.open(`https://wa.me/919105033033?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+
+    // Initialize Menu
+    renderMenu();
+  </script>
+</body>
+</html>
